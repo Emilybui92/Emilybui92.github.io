@@ -3,6 +3,11 @@ layout: single
 title: "Resume"
 permalink: /resume/
 ---
+{% assign resume_pdf = site.static_files | where: "path", "/Emily_Bui_Resume.pdf" | first %}
+{% if resume_pdf %}
+<script>window.location.replace({{ resume_pdf.path | relative_url | jsonify }});</script>
+<div class="actions" markdown="0"><a class="btn" href="{{ resume_pdf.path | relative_url }}">Open Resume PDF</a></div>
+{% else %}
 <p class="eyebrow">Emily Bui · Quantitative Finance &amp; Market Risk</p>
 
 <div class="actions" markdown="0"><a class="btn" href="https://www.linkedin.com/in/emilybuii/">LinkedIn ↗</a><a class="btn" href="/experience/">Experience →</a></div>
@@ -28,3 +33,5 @@ permalink: /resume/
 
 Python · R · SQL · Excel · Tableau · Aladdin · Econometrics · Risk analytics · Financial modeling
 
+
+{% endif %}
