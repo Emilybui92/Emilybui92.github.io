@@ -1,0 +1,12 @@
+# main links
+main:
+  - title: "About"
+    url: /
+  - title: "Experience"
+    url: /portfolio/
+  - title: "Projects"
+    url: /portfolio/
+  - title: "CV"
+    url: /files/Emily_Bui_Resume.pdf
+  - title: "Contact"
+    url: /#contact
