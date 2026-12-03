@@ -19,8 +19,8 @@ This collaborative empirical project at Brandeis University explores customer he
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin:24px 0" markdown="0">
 <div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">109,049</strong><br>Eligible trades</div>
-<div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">26.52 bps</strong><br>Raw median gap</div>
-<div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">274</strong><br>Comparable groups</div>
+<div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">25.98 bps</strong><br>Adjusted gap</div>
+<div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">83,131</strong><br>Regression trades</div>
 </div>
 
 <figure style="margin:24px 0;max-width:580px" markdown="0">
@@ -31,9 +31,16 @@ This collaborative empirical project at Brandeis University explores customer he
 </svg><figcaption>Descriptive medians from the eligible sample; not adjusted regression estimates.</figcaption></figure>
 
 - Corporate and Individual customers exhibit wider proxies than Financial and Treasury customers.
-- The median within-group Corporate–Financial difference is 34.66 bps across 274 comparable bank-day-size groups.
-- Controlled OLS specifications retain a positive Corporate–Financial association; trade-size interactions suggest the gap generally narrows with size.
+- The earlier matched-group analysis reports a median within-group gap of 34.66 bps across 274 bank-day-size groups. A later common-support analysis identifies 368 supported cells; these counts require reconciliation.
+- The updated deck reports a controlled fixed-effects Corporate coefficient of +25.9832 bps (95% CI: 24.698–27.269) on a common regression sample of 83,131 trades. The Corporate × log(size) interaction is −9.8174. These are conditional mean estimates, not median differences.
 - Alternative midpoint specifications produce similar coefficients.
+
+| Customer type | Eligible trades | Median proxy (bps) | Median size |
+|---|---:|---:|---:|
+| Corporate | 70,161 | 30.86 | €275,000 |
+| Financial | 24,863 | 4.34 | €526,000 |
+| Treasury | 12,564 | 4.30 | €5,000,000 |
+| Individuals | 1,461 | 33.25 | €209,000 |
 
 ### Data and methodology
 
