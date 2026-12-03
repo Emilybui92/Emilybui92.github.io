@@ -9,7 +9,7 @@ main:
     url: /skills/
   - title: "Experience"
     url: /experience/
-  - title: "Resume"
-    url: /resume/
+  - title: "Resume PDF"
+    url: /Emily_Bui_Resume%20%281%29.pdf
   - title: "Contact"
     url: /#contact
