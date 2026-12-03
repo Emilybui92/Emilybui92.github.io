@@ -20,13 +20,11 @@ This collaborative empirical project at Brandeis University explores customer he
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;margin:20px 0;" markdown="0">
 <a href="/SEK_EUR_FX_Microstructure_Updated_Exact_Results.pdf" target="_blank" rel="noopener" style="display:block;border:1px solid #d9e2eb;border-radius:9px;overflow:hidden;text-decoration:none;">
 <div style="height:245px;background:#f2f5f8;padding:12px;display:flex;align-items:center;justify-content:center;">
-{% assign cover = site.static_files | where: "path", "/FX_Report_Cover.png" | first %}
-{% if cover %}<img src="/FX_Report_Cover.png" alt="First page of FX research report" style="width:100%;height:100%;object-fit:contain;">{% else %}<span style="color:#28598b;font-weight:600;">Who Pays Wider FX Execution Spreads? · PDF</span>{% endif %}
+<img src="/FX_Report_Cover.png" alt="First page of FX research report" style="width:100%;height:100%;object-fit:contain;">
 </div><div style="padding:15px;"><strong>Full Research Report</strong><p style="margin:5px 0;">15-step empirical analysis · PDF</p><span>Open report ↗</span></div></a>
 <a href="/FX_Spread_Deck_11.21.26.pptx" download style="display:block;border:1px solid #d9e2eb;border-radius:9px;overflow:hidden;text-decoration:none;">
 <div style="height:245px;background:#f2f5f8;padding:12px;display:flex;align-items:center;justify-content:center;">
-{% assign cover = site.static_files | where: "path", "/FX_Slide_Cover.png" | first %}
-{% if cover %}<img src="/FX_Slide_Cover.png" alt="First slide of FX research presentation" style="width:100%;height:100%;object-fit:contain;">{% else %}<span style="color:#28598b;font-weight:600;">Who Pays Wider FX Execution Spreads? · PPTX</span>{% endif %}
+<img src="/FX_Slide_Cover.png" alt="First slide of FX research presentation" style="width:100%;height:100%;object-fit:contain;">
 </div><div style="padding:15px;"><strong>Research Presentation</strong><p style="margin:5px 0;">Methods, findings and figures · PPTX</p><span>Download presentation ↓</span></div></a>
 </div>
 
