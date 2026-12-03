@@ -1,12 +1,13 @@
-# main links
 main:
   - title: "About"
     url: /
-  - title: "Projects"
+  - title: "Research"
+    url: /research/
+  - title: "Portfolio"
     url: /projects/
   - title: "Experience"
-    url: /portfolio/
-  - title: "CV"
-    url: /files/Emily_Bui_Resume.pdf
+    url: /experience/
+  - title: "Resume"
+    url: /resume/
   - title: "Contact"
     url: /#contact
