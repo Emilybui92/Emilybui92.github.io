@@ -52,19 +52,22 @@ At USF, I served as Senior Portfolio Manager in the Investment Club, working on 
 
 I enjoy applying what I learn outside the classroom, including through the KPMG USA Consulting Case Competition and the CFA Institute Research Challenge in Boston.
 
-## Beyond finance
+## Beyond Finance — A Little More About Me
 
-I moved to the U.S. at 15, starting in California with my host family. Since then, I've explored more than 15 states and collected a lot of stories along the way. Every new school, internship and city has brought meaningful people into my life who have shaped who I am today.
+I moved to the U.S. at 15, starting in California with my wonderful host family (and my favorite host cat!). Since then, I’ve explored over 15 states, and every new school, internship, and city has brought incredible people into my life. Growing up as an only child in Vietnam, I especially treasure the big family moments I’ve shared with my cousins in the U.S.
 
-Outside of finance, I'm a self-proclaimed expert in solo trips, group trips and inventing matcha recipes. I love cats, exploring new cuisines and finding little adventures with friends. If corporate life doesn't work out, you'll probably find me running a matcha shop. (Consider this my alternative business plan.)
+When I’m not looking at financial markets, I’m probably planning my next adventure, exploring different cuisines, or experimenting with matcha recipes. I’m a self-proclaimed expert in both solo and group travel.
 
-{% assign gallery = site.static_files | where: "path", "/Beyond_Finance_Gallery.jpg" | first %}
+If I weren’t pursuing a career in finance, I’d probably open a matcha shop. Consider it my backup business plan! 🍵
+
+{% assign gallery = site.static_files | where: "path", "/beyond_finance_moments_that_shaped_me.png" | first %}
 {% if gallery %}
 <figure style="margin:1.25rem 0">
-<img src="{{ gallery.path | relative_url }}" alt="A collection of early memories, friendships, matcha, cats, New Orleans and Washington DC" style="width:100%;height:auto;border-radius:8px;" loading="lazy">
-<figcaption>Little moments, big memories — life beyond the numbers.</figcaption>
+<img src="{{ gallery.path | relative_url }}" alt="My host family, Scholars of Finance friends, host cat, Jacksonville and St. Augustine adventures, and cousins in the U.S." style="width:100%;height:auto;border-radius:8px;" loading="lazy">
 </figure>
 {% endif %}
+
+*Little moments, meaningful people, and a life beyond the numbers.*
 
 ## Let's connect
 
