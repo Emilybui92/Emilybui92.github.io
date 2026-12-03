@@ -22,3 +22,25 @@ Led a student-managed equity portfolio of 22 stocks with roughly $600,000 in ass
 Portfolio construction · Equity research · Valuation · Risk management · Team leadership · Presentation
 
 *Reflects active student-managed portfolio experience.*
+
+
+## Selected Investment Research & Portfolio Reports
+
+<div class="project-grid" markdown="0">
+<section class="project-card">
+<span class="eyebrow">Equity research · November 2024 · 23 slides</span>
+<h3>ResMed, Inc. (NYSE: RMD) — Long Recommendation</h3>
+<p>Historical student stock pitch covering industry dynamics, competitive positioning, investment thesis, risks and financial valuation. The original pitch presented a $282 target price and a 15% 12-month IRR estimate as of November 2024, not a current recommendation.</p>
+{% assign resmed = site.static_files | where: "path", "/files/investment-club/ResMed_Equity_Research_November_2024.pdf" | first %}
+{% if resmed %}<a class="btn" href="{{ resmed.path | relative_url }}" target="_blank" rel="noopener">View presentation PDF ↗</a>{% else %}<span class="more">Presentation PDF not yet uploaded</span>{% endif %}
+</section>
+<section class="project-card">
+<span class="eyebrow">Asset management · October 2024 · 48 slides</span>
+<h3>IC Fund II — Portfolio Report</h3>
+<p>Investment Club at USF team report presented to the Investment Committee. Covers benchmark-relative performance, portfolio composition, risk metrics, company research and financial analysis.</p>
+{% assign fund = site.static_files | where: "path", "/files/investment-club/IC_Fund_II_Portfolio_Report_October_2024.pdf" | first %}
+{% if fund %}<a class="btn" href="{{ fund.path | relative_url }}" target="_blank" rel="noopener">View portfolio report PDF ↗</a>{% else %}<span class="more">Portfolio report PDF not yet uploaded</span>{% endif %}
+</section>
+</div>
+
+*Historical academic work; valuation assumptions and portfolio observations reflect the original presentation dates.*
