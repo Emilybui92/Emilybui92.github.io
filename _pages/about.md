@@ -18,6 +18,14 @@ author_profile: true
 <a href="/projects/var-arena-investors/"><svg viewBox="0 0 240 130" role="img" aria-label="Illustrative risk distribution, not actual portfolio results"><path d="M10 110 C48 110 64 12 120 12 S192 110 230 110 L230 110Z" fill="#b7d0e6"/><path d="M10 110 C30 110 42 80 55 60 L55 110Z" fill="#28598b"/><line x1="55" y1="58" x2="55" y2="112" stroke="#28598b" stroke-dasharray="4 4"/><text x="12" y="48" font-size="11" fill="#273340">Tail risk</text><text x="120" y="125" text-anchor="middle" font-size="10" fill="#273340">Illustrative distribution</text></svg><span>Market Risk &amp; VaR</span></a>
 </div>
 
+## Corporate experience
+
+<div class="timeline" markdown="0">
+<article><span class="eyebrow">Jan – Mar 2026 · Remote</span><h3>Keystone Equities — Real Estate Fellowship</h3><p>Private credit sourcing, real estate underwriting and transaction structuring.</p></article>
+<article><span class="eyebrow">May – Aug 2025 · Jacksonville, FL</span><h3>Arena Investors, LP — Quantitative Market Risk &amp; Treasury Summer Analyst</h3><p>Fixed-income risk, Value-at-Risk methodology in Aladdin, rate scenarios, FX stress testing and treasury analytics.</p></article>
+<article><span class="eyebrow">May – Aug 2023 · Remote</span><h3>Berkman Woods — Private Equity Summer Analyst</h3><p>Financial analysis, investment screening and transaction support across industrial, staffing and healthcare businesses.</p></article>
+</div>
+
 ## University &amp; Academic Experience
 
 <div class="timeline" markdown="0">
@@ -30,14 +38,6 @@ author_profile: true
 <div class="project-grid" markdown="0">
 <a class="project-card" href="/projects/fx-microstructure-sek-eur/"><span class="eyebrow">01 / FX microstructure · Work in progress</span><div class="metric">109,049</div><h3>Who Pays Wider FX Execution Spreads?</h3><p>Trade-level analysis of customer heterogeneity in SEK/EUR execution-spread proxies.</p><strong>Python · Fixed effects · Robustness</strong><span class="more">Read research →</span></a>
 <a class="project-card" href="/projects/h1b-unemployment-growth/"><span class="eyebrow">02 / Labor economics · Academic project</span><div class="metric">1993–2024</div><h3>H-1B Visas, Unemployment and Economic Growth</h3><p>Macroeconomic evidence, model sensitivity and the role of long-run trends.</p><strong>R · Econometrics · Time series</strong><span class="more">Read research →</span></a>
-</div>
-
-## Corporate experience
-
-<div class="timeline" markdown="0">
-<article><span class="eyebrow">Jan – Mar 2026 · Remote</span><h3>Keystone Equities — Real Estate Fellowship</h3><p>Private credit sourcing, real estate underwriting and transaction structuring.</p></article>
-<article><span class="eyebrow">May – Aug 2025 · Jacksonville, FL</span><h3>Arena Investors, LP — Quantitative Market Risk &amp; Treasury Summer Analyst</h3><p>Fixed-income risk, Value-at-Risk methodology in Aladdin, rate scenarios, FX stress testing and treasury analytics.</p></article>
-<article><span class="eyebrow">May – Aug 2023 · Remote</span><h3>Berkman Woods — Private Equity Summer Analyst</h3><p>Financial analysis, investment screening and transaction support across industrial, staffing and healthcare businesses.</p></article>
 </div>
 
 ## Education
