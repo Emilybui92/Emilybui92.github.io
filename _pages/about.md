@@ -5,11 +5,11 @@ title: "About"
 author_profile: true
 ---
 <div class="hero" markdown="0">
-<p class="eyebrow">Quantitative finance · Empirical research · Brandeis University</p>
-<h1>Hi, I’m Emily Bui.</h1>
-<p class="lead">I’m a graduate student in Business Analytics interested in the intersection of financial markets, quantitative risk and economics.</p>
-<p>My work brings together market risk, fixed-income analytics, FX market microstructure and empirical econometrics. I enjoy turning complex financial questions into clear, evidence-based analysis, drawing on experience in investment management, treasury and private markets.</p>
-<div class="actions"><a class="btn primary" href="/research/">Explore research</a><a class="btn" href="/projects/">Portfolio</a><a class="btn" href="/resume/">Resume</a></div>
+<h1>Hello there 👋</h1>
+<p class="eyebrow">Quantitative finance · Brandeis University ’27 · Waltham, MA</p>
+<p class="lead">Hey — I’m Emily, a Business Analytics graduate student at Brandeis University. I’m interested in financial markets, quantitative risk and applied economics, and enjoy using data to understand how markets behave.</p>
+<p class="lead">My experience spans market risk and treasury at Arena Investors, private credit and private equity. My current research explores FX market microstructure and the relationship between skilled immigration and U.S. macroeconomic outcomes.</p>
+<div class="actions"><a class="btn" href="/projects/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg> Projects</a><a class="btn" href="/resume/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7m-7 4h7"/></svg> Resume</a><a class="btn" href="/research/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg> Research</a><a class="btn" href="https://www.linkedin.com/in/emilybuii/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7m0-10v.1m4 10v-7m0 3a3 3 0 0 1 6 0v4"/></svg> LinkedIn</a></div>
 </div>
 
 ## Featured research
