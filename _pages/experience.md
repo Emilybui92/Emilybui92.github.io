@@ -20,7 +20,7 @@ permalink: /experience/
 ## Corporate experience
 
 <div class="timeline" markdown="0">
-<article><span class="eyebrow">Jan – Mar 2026</span><h3>Keystone Equities, LLC — Real Estate Fellowship</h3><p>Real estate and private credit deal sourcing, underwriting and transaction structuring.</p><a href="/projects/private-credit-deals/">Selected project →</a></article>
+<article><span class="eyebrow">Jan – Mar 2026</span><h3>Keystone Equities, LLC — Real Estate Fellowship</h3><p>Real estate and private credit deal sourcing, underwriting and transaction structuring.</p></article>
 <article><span class="eyebrow">May – Aug 2025</span><h3>Arena Investors, LP — Quantitative Market Risk &amp; Treasury Summer Analyst</h3><p>Supported Value-at-Risk methodology in Aladdin, fixed-income scenario analysis, FX stress testing and treasury funding analysis. Co-authored a 15-slide team presentation covering historical VaR, risk attribution, Expected Shortfall and stress testing.</p><a class="btn" href="/projects/var-arena-investors/">View VaR methodology project →</a> <a class="btn" href="/Arena_VaR_Overview.pdf" target="_blank" rel="noopener">View Presentation PDF ↗</a></article>
 <article><span class="eyebrow">May – Aug 2023</span><h3>Berkman Woods — Private Equity Summer Analyst</h3><p>Investment screening, financial analysis, CIM review and transaction support across industrial, staffing and healthcare sectors.</p></article>
 </div>
