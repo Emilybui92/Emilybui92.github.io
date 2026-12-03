@@ -79,6 +79,21 @@ author_profile: true
 
 <div class="tags" markdown="0"><span>Python</span><span>R</span><span>SQL</span><span>Excel</span><span>Tableau</span><span>Aladdin</span><span>Econometrics</span><span>Value-at-Risk</span><span>Stress testing</span><span>Financial modeling</span></div>
 
+## Beyond Finance — A Little More About Me
+
+I moved to the U.S. at 15, starting in California with my wonderful host family (and my favorite host cat!). Since then, I’ve explored over 15 states, and every new school, internship, and city has brought incredible people into my life. Growing up as an only child in Vietnam, I especially treasure the big family moments I’ve shared with my cousins in the U.S.
+
+When I’m not looking at financial markets, I’m probably planning my next adventure, exploring different cuisines, or experimenting with matcha recipes. I’m a self-proclaimed expert in both solo and group travel.
+
+If I weren’t pursuing a career in finance, I’d probably open a matcha shop. Consider it my backup business plan! 🍵
+
+<figure style="margin:1.25rem 0">
+<img src="{{ '/Beyond%20Finance_%20Moments%20That%20Shaped%20Me.png' | relative_url }}" alt="My host family, Scholars of Finance friends, host cat, Jacksonville and St. Augustine adventures, and cousins in the U.S." style="width:100%;height:auto;border-radius:8px;" loading="lazy">
+</figure>
+
+*Little moments, meaningful people, and a life beyond the numbers.*
+
+
 <h2 id="contact">Contact</h2>
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/emilybuii/) or explore my [GitHub](https://github.com/Emilybui92).
