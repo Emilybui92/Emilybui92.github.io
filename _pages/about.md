@@ -12,6 +12,12 @@ author_profile: true
 <div class="actions"><a class="btn" href="/projects/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg> Projects</a><a class="btn" href="/resume/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7m-7 4h7"/></svg> Resume</a><a class="btn" href="/research/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg> Research</a><a class="btn" href="https://www.linkedin.com/in/emilybuii/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7m0-10v.1m4 10v-7m0 3a3 3 0 0 1 6 0v4"/></svg> LinkedIn</a></div>
 </div>
 
+<div class="research-visual" markdown="0">
+<a href="/projects/fx-microstructure-sek-eur/"><svg viewBox="0 0 240 130" role="img" aria-label="Median FX execution spread proxies by customer type"><g fill="#28598b"><rect x="24" y="20" width="36" height="93" rx="3"/><rect x="76" y="100" width="36" height="13" rx="3"/><rect x="128" y="100" width="36" height="13" rx="3"/><rect x="180" y="13" width="36" height="100" rx="3"/></g><g font-size="10" fill="#273340" text-anchor="middle"><text x="42" y="126">Corp.</text><text x="94" y="126">Fin.</text><text x="146" y="126">Treas.</text><text x="198" y="126">Ind.</text></g></svg><span>FX Market Microstructure</span></a>
+<a href="/projects/h1b-unemployment-growth/"><svg viewBox="0 0 240 130" role="img" aria-label="Two baseline coefficients and confidence intervals"><line x1="180" y1="12" x2="180" y2="110" stroke="#879bad" stroke-dasharray="4 4"/><g stroke="#28598b" stroke-width="3" fill="#28598b"><line x1="39" y1="40" x2="167" y2="40"/><circle cx="103" cy="40" r="4"/><line x1="49" y1="85" x2="196" y2="85"/><circle cx="122" cy="85" r="4"/></g><g fill="#273340" font-size="10"><text x="12" y="20">Unemployment</text><text x="12" y="65">GDP growth</text><text x="176" y="125">0</text></g></svg><span>H-1B &amp; the U.S. Economy</span></a>
+<a href="/projects/var-arena-investors/"><svg viewBox="0 0 240 130" role="img" aria-label="Illustrative risk distribution, not actual portfolio results"><path d="M10 110 C48 110 64 12 120 12 S192 110 230 110 L230 110Z" fill="#b7d0e6"/><path d="M10 110 C30 110 42 80 55 60 L55 110Z" fill="#28598b"/><line x1="55" y1="58" x2="55" y2="112" stroke="#28598b" stroke-dasharray="4 4"/><text x="12" y="48" font-size="11" fill="#273340">Tail risk</text><text x="120" y="125" text-anchor="middle" font-size="10" fill="#273340">Illustrative distribution</text></svg><span>Market Risk &amp; VaR</span></a>
+</div>
+
 ## Featured research
 
 <div class="project-grid" markdown="0">
@@ -32,6 +38,20 @@ author_profile: true
 <div class="timeline" markdown="0">
 <article><span class="eyebrow">2026 – present · Waltham, MA</span><h3>Brandeis University</h3><p>M.S. Business Analytics · Expected December 2027. Graduate research in FX microstructure and empirical economics.</p></article>
 <article><span class="eyebrow">Graduated May 2026 · Tampa, FL</span><h3>University of South Florida</h3><p>B.S. Economics &amp; Quantitative Econometrics and Business · Finance minor. Student investment portfolio management.</p></article>
+</div>
+
+## Academic leadership & activities
+
+<div class="timeline" markdown="0">
+<article><span class="eyebrow">Jan 2023 – Dec 2024</span><h3>Investment Club at USF — Senior Portfolio Manager</h3><p>Equity research, fundamental valuation and management of a 22-stock student portfolio with $600K in AUM.</p></article>
+<article><span class="eyebrow">Aug 2023 – Aug 2024</span><h3>Scholars of Finance at USF — Co-founder &amp; Executive Vice President</h3><p>Chapter development, professional partnerships and student leadership programs.</p></article>
+</div>
+
+## Competitions
+
+<div class="timeline" markdown="0">
+<article><span class="eyebrow">2026 · Boston</span><h3>CFA Institute Research Challenge</h3><p>Equity research on American Tower (NYSE: AMT), including financial analysis and investment risks.</p></article>
+<article><span class="eyebrow">2023</span><h3>KPMG USA Consulting Case Competition — Top 5 nationally</h3><p>Three-year Banking-as-a-Service strategy for a regional bank.</p></article>
 </div>
 
 ## Selected applied projects
