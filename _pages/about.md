@@ -21,7 +21,7 @@ author_profile: true
 ## University &amp; Academic Experience
 
 <div class="timeline" markdown="0">
-<article><span class="eyebrow">Sep 2026 – Present · Waltham, MA</span><h3>Brandeis University — Graduate Researcher</h3><p>Conduct empirical research on foreign exchange market microstructure, analyzing customer execution spreads and pricing heterogeneity in SEK/EUR transactions using Python and econometric models.</p><a href="/research/">Explore academic research →</a></article>
+<article><span class="eyebrow">Sep 2026 – Present · Waltham, MA</span><h3>Brandeis University — Graduate Researcher</h3><p>Conduct empirical research on foreign exchange market microstructure, analyzing customer execution spreads and pricing heterogeneity in SEK/EUR transactions using Python and econometric models.</p><a href="/projects/fx-microstructure-sek-eur/">Explore FX Market Microstructure Research →</a></article>
 <article><span class="eyebrow">Aug 2024 – May 2025 · Tampa, FL</span><h3>University of South Florida Student Government — Professional Development Manager</h3><p>Partnered with the campus Career Development Center to develop career resources and networking events for a university community of 44,000+ students. Collaborated across campus departments to support student engagement and professional development.</p></article>
 </div>
 
