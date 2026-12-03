@@ -1,37 +1,50 @@
 ---
+layout: single
 permalink: /
-title: "About Me"
-excerpt: "Quantitative Risk & Finance Analyst"
+title: "About"
 author_profile: true
-redirect_from: 
-  - /about/
 ---
+<div class="hero" markdown="0">
+<h1>Hello there 👋</h1>
+<p class="eyebrow">Quantitative finance · Brandeis University ’27 · Waltham, MA</p>
+<p class="lead">Hey — I’m Emily, a Business Analytics graduate student at Brandeis University. I’m interested in financial markets, quantitative risk and applied economics, and enjoy using data to understand how markets behave.</p>
+<p class="lead">My experience spans market risk and treasury at Arena Investors, private credit and private equity. My current research explores FX market microstructure and the relationship between skilled immigration and U.S. macroeconomic outcomes.</p>
+<div class="actions"><a class="btn" href="/projects/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg> Projects</a><a class="btn" href="/resume/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7m-7 4h7"/></svg> Resume</a><a class="btn" href="/research/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg> Research</a><a class="btn" href="https://www.linkedin.com/in/emilybuii/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7m0-10v.1m4 10v-7m0 3a3 3 0 0 1 6 0v4"/></svg> LinkedIn</a></div>
+</div>
 
-# Hi, I’m Emily Bui
+## Featured research
 
-Business analytics graduate student with hands-on experience in **market risk, treasury, private credit, and financial modeling**. I build VaR, scenario, and regression models in Python, R, and SQL, with internship experience at Arena Investors and deal work across private markets.
+<div class="project-grid" markdown="0">
+<a class="project-card" href="/projects/fx-microstructure-sek-eur/"><span class="eyebrow">01 / FX microstructure · Work in progress</span><div class="metric">109,049</div><h3>Who Pays Wider FX Execution Spreads?</h3><p>Trade-level analysis of customer heterogeneity in SEK/EUR execution-spread proxies.</p><strong>Python · Fixed effects · Robustness</strong><span class="more">Read research →</span></a>
+<a class="project-card" href="/projects/h1b-unemployment-growth/"><span class="eyebrow">02 / Labor economics · Academic project</span><div class="metric">1993–2024</div><h3>H-1B Visas, Unemployment and Economic Growth</h3><p>Macroeconomic evidence, model sensitivity and the role of long-run trends.</p><strong>R · Econometrics · Time series</strong><span class="more">Read research →</span></a>
+</div>
 
-### Areas of Expertise
-Market Risk · Value-at-Risk · Scenario Analysis · FX Microstructure · Private Credit · Financial Modeling · Python · SQL · DCF · LBO
+## Corporate experience
 
-### Featured Research
-**Who Pays Wider FX Execution Spreads?**  
-Observational study of SEK/EUR customer transactions (109,049 eligible trades). Corporate customers show a persistent ~26 bps wider execution-spread proxy than Financial customers after controls; the gap narrows with trade size.  
-[Read the project summary →](/projects/fx-microstructure-sek-eur/)
+<div class="timeline" markdown="0">
+<article><span class="eyebrow">Jan – Mar 2026 · Remote</span><h3>Keystone Equities — Real Estate Fellowship</h3><p>Private credit sourcing, real estate underwriting and transaction structuring.</p></article>
+<article><span class="eyebrow">May – Aug 2025 · Jacksonville, FL</span><h3>Arena Investors, LP — Quantitative Market Risk &amp; Treasury Summer Analyst</h3><p>Fixed-income risk, Value-at-Risk methodology in Aladdin, rate scenarios, FX stress testing and treasury analytics.</p></article>
+<article><span class="eyebrow">May – Aug 2023 · Remote</span><h3>Berkman Woods — Private Equity Summer Analyst</h3><p>Financial analysis, investment screening and transaction support across industrial, staffing and healthcare businesses.</p></article>
+</div>
 
-### Education
-**Brandeis University** — M.S. Business Analytics (minor in Artificial Intelligence & Mathematics)  
-Waltham, MA · Expected Dec. 2027  
-GPA 4.0/4.0 · CFA Level I Candidate
+## Academic experience
 
-**University of South Florida** — B.S. Economics & Quantitative Econometrics and Business (minor in Finance)  
-Tampa, FL · May 2026  
-GPA 3.4/4.0
+<div class="timeline" markdown="0">
+<article><span class="eyebrow">2026 – present · Waltham, MA</span><h3>Brandeis University</h3><p>M.S. Business Analytics · Expected December 2027. Graduate research in FX microstructure and empirical economics.</p></article>
+<article><span class="eyebrow">Graduated May 2026 · Tampa, FL</span><h3>University of South Florida</h3><p>B.S. Economics &amp; Quantitative Econometrics and Business · Finance minor. Student investment portfolio management.</p></article>
+</div>
 
-### Selected Highlights
-- Developed VaR methodology in Aladdin for a $330M fixed-income insurance portfolio and ran scenario analysis ahead of the September 2025 FOMC meeting.
-- Sourced and structured two private credit deals ($30M–$150M+ loans, 70% LTV) in student housing and multi-purpose real estate.
-- Managed a 22-stock, $600K student portfolio as Senior Portfolio Manager; ~15% expected IRR.
-- Built regression models on 25 million FX transaction records quantifying a 50× pricing-transparency gap.
+## Selected applied projects
 
-[Download my CV](/files/Emily_Bui_Resume.pdf)
+<div class="project-grid" markdown="0">
+<a class="project-card" href="/projects/var-arena-investors/"><span class="eyebrow">Market risk</span><h3>VaR &amp; Scenario Analysis</h3><p>Fixed-income portfolio risk and interest-rate scenarios.</p><span class="more">Explore project →</span></a>
+<a class="project-card" href="/projects/investment-club-portfolio/"><span class="eyebrow">Investment management</span><h3>Student Investment Portfolio</h3><p>Equity research, portfolio construction and monitoring.</p><span class="more">Explore project →</span></a>
+</div>
+
+## Technical skills
+
+<div class="tags" markdown="0"><span>Python</span><span>R</span><span>SQL</span><span>Excel</span><span>Tableau</span><span>Aladdin</span><span>Econometrics</span><span>Value-at-Risk</span><span>Stress testing</span><span>Financial modeling</span></div>
+
+<h2 id="contact">Contact</h2>
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/emilybuii/) or explore my [GitHub](https://github.com/Emilybui92).
