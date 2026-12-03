@@ -15,19 +15,14 @@ Do Corporate customers face systematically wider execution-spread proxies than F
 
 This collaborative empirical project at Brandeis University explores customer heterogeneity in OTC foreign exchange markets, drawing on the customer-order-flow literature, including Osler, Mende and Menkhoff (2011).
 
-### Research materials
+### Research Materials — Full Report & Presentation
 
-**Preliminary research — November 2026.** 
-
-{% assign report = site.static_files | where: "path", "/SEK_EUR_FX_Microstructure_Updated_Exact_Results.pdf" | first %}
-{% assign deck = site.static_files | where: "path", "/FX_Spread_Deck_11.21.26.pptx" | first %}
 <div class="actions" markdown="0">
-{% if report %}<a class="btn" href="{{ report.path | relative_url }}">Full Research Report (PDF)</a>{% endif %}
-{% if deck %}<a class="btn" href="{{ deck.path | relative_url }}">Research Presentation (PPTX)</a>{% endif %}
+<a class="btn" href="/SEK_EUR_FX_Microstructure_Updated_Exact_Results.pdf" target="_blank" rel="noopener">Open Full Research Report (PDF) ↗</a>
+<a class="btn" href="/FX_Spread_Deck_11.21.26.pptx" download>Download Research Presentation (PPTX) ↓</a>
 </div>
-{% unless report and deck %}
-<p>Research materials pending upload.</p>
-{% endunless %}
+
+Preliminary research · November 2026.
 
 ### Key findings
 
