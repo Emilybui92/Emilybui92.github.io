@@ -35,7 +35,9 @@ The presentation discussed illustrative monetary-policy scenarios, including unc
 **VaR Overview — Types, Calculation, Examples, and Shortcomings**  
 Summer 2025 · Collaborative internship presentation · 15 slides
 
-This public summary describes methodology only. The original company-branded deck contains position-level holdings and portfolio risk information; it is not hosted here. Any public presentation copy should be approved by the employer and stripped of nonpublic information.
+<div class="actions" markdown="0"><a class="btn" href="{{ '/Arena_VaR_Overview.pdf' | relative_url }}" target="_blank" rel="noopener">View Presentation PDF ↗</a></div>
+
+The 10-slide Public Portfolio Edition is an independent, adapted summary of the collaborative internship presentation, with illustrative examples and no original position-level portfolio data. The original internal deck is not hosted here. This adaptation is not an official Arena Investors publication or endorsement.
 
 ## Technical focus
 
