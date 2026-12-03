@@ -8,13 +8,36 @@ excerpt: "Finance, economics, research and a little life beyond the numbers."
 
 Hey — I’m Emily! I’m a graduate student in Business Analytics at Brandeis University with a background in economics and quantitative econometrics. I’m interested in how financial markets work, how risk travels through portfolios, and how economic policy shapes real-world outcomes.
 
+## Education
+
+**Brandeis University** — M.S. Business Analytics · Expected December 2027
+
+**University of South Florida** — B.S. Economics & Quantitative Econometrics and Business · Finance minor · May 2026
+
+## Professional experience
+
+- **Keystone Equities, LLC** — Real Estate Fellowship · Jan–Mar 2026
+- **Arena Investors, LP** — Quantitative Market Risk & Treasury Summer Analyst · May–Aug 2025
+- **Berkman Woods** — Private Equity Summer Analyst · May–Aug 2023
+
+[Explore professional experience →](/experience/)
+
+## Academic research
+
+- [FX Market Microstructure — SEK/EUR](/projects/fx-microstructure-sek-eur/)
+- [H-1B Visas, Unemployment and Economic Growth](/projects/h1b-unemployment-growth/)
+
+## Technical skills
+
+Python · R · SQL · Excel · Tableau · Aladdin · Econometrics · Risk analytics · Financial modeling
+
 ## My academic journey
 
 I earned my undergraduate degree at the University of South Florida, studying economics and quantitative econometrics and business, with a minor in finance. At Brandeis, I am building on that foundation through business analytics, mathematics and artificial intelligence, with an expected graduation in December 2027.
 
 My research interests include macroeconomics, monetary policy, interest rates, foreign exchange market microstructure, fixed-income risk and applied econometrics.
 
-## What I do
+## Explore my work
 
 <div class="project-grid" markdown="0">
 <a class="project-card" href="/research/"><span class="eyebrow">01 · Research</span><h3>Empirical finance &amp; economics</h3><p>Trade-level FX research and macroeconomic analysis of H-1B visa issuance, unemployment and growth.</p><span class="more">Explore research →</span></a>
