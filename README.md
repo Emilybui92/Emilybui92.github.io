@@ -3,3 +3,4 @@ Personal academic/professional website based on Academic Pages template, showcas
 
 Updated website and direct resume PDF links.
 Updated Agilent and LPL Financial projects.
+Updated university employment and graduate research experience.
