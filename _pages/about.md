@@ -18,6 +18,13 @@ author_profile: true
 <a href="/projects/var-arena-investors/"><svg viewBox="0 0 240 130" role="img" aria-label="Illustrative risk distribution, not actual portfolio results"><path d="M10 110 C48 110 64 12 120 12 S192 110 230 110 L230 110Z" fill="#b7d0e6"/><path d="M10 110 C30 110 42 80 55 60 L55 110Z" fill="#28598b"/><line x1="55" y1="58" x2="55" y2="112" stroke="#28598b" stroke-dasharray="4 4"/><text x="12" y="48" font-size="11" fill="#273340">Tail risk</text><text x="120" y="125" text-anchor="middle" font-size="10" fill="#273340">Illustrative distribution</text></svg><span>Market Risk &amp; VaR</span></a>
 </div>
 
+## University &amp; Academic Experience
+
+<div class="timeline" markdown="0">
+<article><span class="eyebrow">Sep 2026 – Present · Waltham, MA</span><h3>Brandeis University — Graduate Researcher</h3><p>Conduct empirical research on foreign exchange market microstructure, analyzing customer execution spreads and pricing heterogeneity in SEK/EUR transactions using Python and econometric models.</p><a href="/research/">Explore academic research →</a></article>
+<article><span class="eyebrow">Aug 2024 – May 2025 · Tampa, FL</span><h3>University of South Florida Student Government — Professional Development Manager</h3><p>Partnered with the campus Career Development Center to develop career resources and networking events for a university community of 44,000+ students. Collaborated across campus departments to support student engagement and professional development.</p></article>
+</div>
+
 ## Academic Research Experience
 
 <div class="project-grid" markdown="0">
