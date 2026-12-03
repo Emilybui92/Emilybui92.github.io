@@ -37,4 +37,4 @@ Outside of academics and markets, I enjoy meditation, fashion, traveling, explor
 
 I'm always interested in conversations about financial markets, quantitative risk, research and opportunities to learn.
 
-<div class="actions" markdown="0"><a class="btn" href="mailto:blmkhue2004@gmail.com">Email</a><a class="btn" href="https://www.linkedin.com/in/emilybuii/">LinkedIn</a><a class="btn" href="/resume/">Resume</a><a class="btn" href="/">Home</a></div>
+<div class="actions" markdown="0"><a class="btn" href="mailto:blmkhue2004@gmail.com">Email</a><a class="btn" href="https://www.linkedin.com/in/emilybuii/">LinkedIn</a><a class="btn" href="/Emily_Bui_Resume%20%281%29.pdf">Resume</a><a class="btn" href="/">Home</a></div>
