@@ -12,7 +12,12 @@ redirect_from:
 Business analytics graduate student with hands-on experience in **market risk, treasury, private credit, and financial modeling**. I build VaR, scenario, and regression models in Python, R, and SQL, with internship experience at Arena Investors and deal work across private markets.
 
 ### Areas of Expertise
-Market Risk · Value-at-Risk · Scenario Analysis · FX Hedging · Private Credit · Financial Modeling · Python · SQL · DCF · LBO
+Market Risk · Value-at-Risk · Scenario Analysis · FX Microstructure · Private Credit · Financial Modeling · Python · SQL · DCF · LBO
+
+### Featured Research
+**Who Pays Wider FX Execution Spreads?**  
+Observational study of SEK/EUR customer transactions (109,049 eligible trades). Corporate customers show a persistent ~26 bps wider execution-spread proxy than Financial customers after controls; the gap narrows with trade size.  
+[Read the project summary →](/projects/fx-microstructure-sek-eur/)
 
 ### Education
 **Brandeis University** — M.S. Business Analytics (minor in Artificial Intelligence & Mathematics)  
