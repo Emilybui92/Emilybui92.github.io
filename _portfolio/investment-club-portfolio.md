@@ -41,6 +41,12 @@ Portfolio construction · Equity research · Valuation · Risk management · Tea
 {% assign fund = site.static_files | where: "path", "/IC_Fund_II_Portfolio_Report_October_2024.pdf" | first %}
 {% if fund %}<a class="btn" href="{{ fund.path | relative_url }}" target="_blank" rel="noopener">View portfolio report PDF ↗</a>{% else %}<span class="more">Portfolio report PDF not yet uploaded</span>{% endif %}
 </section>
+<section class="project-card">
+<span class="eyebrow">Equity research · Investment Committee</span>
+<h3>Mueller Industries, Inc. (NYSE: MLI)</h3>
+<p>Student Investment Club investment research presentation.</p>
+<a class="btn" href="/Mueller%20Industries%2C%20Inc%20%28MLI%29%20ICM.pdf" target="_blank" rel="noopener">View presentation PDF ↗</a>
+</section>
 </div>
 
 *Historical academic work; valuation assumptions and portfolio observations reflect the original presentation dates.*
