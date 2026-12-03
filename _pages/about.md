@@ -18,7 +18,7 @@ author_profile: true
 <a href="/projects/var-arena-investors/"><svg viewBox="0 0 240 130" role="img" aria-label="Illustrative risk distribution, not actual portfolio results"><path d="M10 110 C48 110 64 12 120 12 S192 110 230 110 L230 110Z" fill="#b7d0e6"/><path d="M10 110 C30 110 42 80 55 60 L55 110Z" fill="#28598b"/><line x1="55" y1="58" x2="55" y2="112" stroke="#28598b" stroke-dasharray="4 4"/><text x="12" y="48" font-size="11" fill="#273340">Tail risk</text><text x="120" y="125" text-anchor="middle" font-size="10" fill="#273340">Illustrative distribution</text></svg><span>Market Risk &amp; VaR</span></a>
 </div>
 
-## Featured research
+## Academic Research Experience
 
 <div class="project-grid" markdown="0">
 <a class="project-card" href="/projects/fx-microstructure-sek-eur/"><span class="eyebrow">01 / FX microstructure · Work in progress</span><div class="metric">109,049</div><h3>Who Pays Wider FX Execution Spreads?</h3><p>Trade-level analysis of customer heterogeneity in SEK/EUR execution-spread proxies.</p><strong>Python · Fixed effects · Robustness</strong><span class="more">Read research →</span></a>
@@ -33,7 +33,7 @@ author_profile: true
 <article><span class="eyebrow">May – Aug 2023 · Remote</span><h3>Berkman Woods — Private Equity Summer Analyst</h3><p>Financial analysis, investment screening and transaction support across industrial, staffing and healthcare businesses.</p></article>
 </div>
 
-## Academic experience
+## Education
 
 <div class="timeline" markdown="0">
 <article><span class="eyebrow">2026 – present · Waltham, MA</span><h3>Brandeis University</h3><p>M.S. Business Analytics · Expected December 2027. Graduate research in FX microstructure and empirical economics.</p></article>
