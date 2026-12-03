@@ -60,9 +60,14 @@ When I’m not looking at financial markets, I’m probably planning my next adv
 
 If I weren’t pursuing a career in finance, I’d probably open a matcha shop. Consider it my backup business plan! 🍵
 
-<figure style="margin:1.25rem 0">
-<img src="{{ '/Beyond%20Finance_%20Moments%20That%20Shaped%20Me.png' | relative_url }}" alt="My host family, Scholars of Finance friends, host cat, Jacksonville and St. Augustine adventures, and cousins in the U.S." style="width:100%;height:auto;border-radius:8px;" loading="lazy">
-</figure>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px;margin:24px 0;align-items:start;" markdown="0">
+<figure style="margin:0;min-width:0;"><img src="/IMG_1764.jpeg" alt="My host family in California — where my American journey began at 15." loading="lazy" style="display:block;width:100%;height:auto;border-radius:5px;"><figcaption style="margin-top:8px;font-size:14px;line-height:1.5;color:#626b77;">My host family in California — where my American journey began at 15.</figcaption></figure>
+<figure style="margin:0;min-width:0;"><img src="/IMG_1763.webp" alt="Co-founding Scholars of Finance with friends at USF." loading="lazy" style="display:block;width:100%;height:auto;border-radius:5px;"><figcaption style="margin-top:8px;font-size:14px;line-height:1.5;color:#626b77;">Co-founding Scholars of Finance with friends at USF.</figcaption></figure>
+<figure style="margin:0;min-width:0;"><img src="/IMG_1759.webp" alt="My host cat, one of my favorite little companions." loading="lazy" style="display:block;width:100%;height:auto;border-radius:5px;"><figcaption style="margin-top:8px;font-size:14px;line-height:1.5;color:#626b77;">My host cat, one of my favorite little companions.</figcaption></figure>
+<figure style="margin:0;min-width:0;"><img src="/IMG_1755.webp" alt="Exploring St. Augustine during my Jacksonville internship." loading="lazy" style="display:block;width:100%;height:auto;border-radius:5px;"><figcaption style="margin-top:8px;font-size:14px;line-height:1.5;color:#626b77;">Exploring St. Augustine during my Jacksonville internship.</figcaption></figure>
+<figure style="margin:0;min-width:0;"><img src="/IMG_1757.webp" alt="Christmas with my cousins — my first taste of life in a big family." loading="lazy" style="display:block;width:100%;height:auto;border-radius:5px;"><figcaption style="margin-top:8px;font-size:14px;line-height:1.5;color:#626b77;">Christmas with my cousins — my first taste of life in a big family.</figcaption></figure>
+<figure style="margin:0;min-width:0;"><img src="/IMG_1761.webp" alt="Matcha adventures, one cup at a time." loading="lazy" style="display:block;width:100%;height:auto;border-radius:5px;"><figcaption style="margin-top:8px;font-size:14px;line-height:1.5;color:#626b77;">Matcha adventures, one cup at a time.</figcaption></figure>
+</div>
 
 *Little moments, meaningful people, and a life beyond the numbers.*
 
