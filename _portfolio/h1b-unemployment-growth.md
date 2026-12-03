@@ -11,6 +11,10 @@ permalink: /projects/h1b-unemployment-growth/
 
 How is H-1B visa issuance intensity associated with U.S. unemployment and real GDP growth? This project examines whether the historical aggregate data support a relationship between skilled immigration and macroeconomic outcomes.
 
+### Research Presentation
+
+<div class="actions" markdown="0"><a class="btn" href="/Stats%20Project%20Slide%20Deck%20%284%29.pdf" target="_blank" rel="noopener">View Full Research Presentation (PDF) ↗</a></div>
+
 ### Data and research design
 
 The dataset contains 32 annual observations covering FY1993–2024. Visa issuance figures come from the U.S. Department of State; labor force and unemployment from BLS; real GDP from BEA; and the federal funds rate from the Federal Reserve via FRED. Monthly and quarterly observations are aligned to the federal fiscal year (October–September).
