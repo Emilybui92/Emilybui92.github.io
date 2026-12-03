@@ -60,12 +60,9 @@ When I’m not looking at financial markets, I’m probably planning my next adv
 
 If I weren’t pursuing a career in finance, I’d probably open a matcha shop. Consider it my backup business plan! 🍵
 
-{% assign gallery = site.static_files | where: "path", "/beyond_finance_moments_that_shaped_me.png" | first %}
-{% if gallery %}
 <figure style="margin:1.25rem 0">
-<img src="{{ gallery.path | relative_url }}" alt="My host family, Scholars of Finance friends, host cat, Jacksonville and St. Augustine adventures, and cousins in the U.S." style="width:100%;height:auto;border-radius:8px;" loading="lazy">
+<img src="{{ '/Beyond%20Finance_%20Moments%20That%20Shaped%20Me.png' | relative_url }}" alt="My host family, Scholars of Finance friends, host cat, Jacksonville and St. Augustine adventures, and cousins in the U.S." style="width:100%;height:auto;border-radius:8px;" loading="lazy">
 </figure>
-{% endif %}
 
 *Little moments, meaningful people, and a life beyond the numbers.*
 
