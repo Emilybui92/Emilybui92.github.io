@@ -96,4 +96,9 @@ If I weren’t pursuing a career in finance, I’d probably open a matcha shop. 
 
 <h2 id="contact">Contact</h2>
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/emilybuii/) or explore my [GitHub](https://github.com/Emilybui92).
+<div style="margin:16px 0;line-height:1.9;" markdown="0">
+<p style="margin:4px 0;"><strong>Email:</strong> <a href="mailto:blmkhue2004@gmail.com">blmkhue2004@gmail.com</a></p>
+<p style="margin:4px 0;"><strong>Phone:</strong> <a href="tel:+18137246647">+1 (813) 724-6647</a></p>
+<p style="margin:4px 0;"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/emilybuii/">linkedin.com/in/emilybuii</a></p>
+<p style="margin:4px 0;"><strong>GitHub:</strong> <a href="https://github.com/Emilybui92">github.com/Emilybui92</a></p>
+</div>
