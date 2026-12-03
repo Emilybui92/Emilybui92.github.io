@@ -54,7 +54,17 @@ I enjoy applying what I learn outside the classroom, including through the KPMG 
 
 ## Beyond finance
 
-Outside of academics and markets, I enjoy meditation, fashion, traveling, exploring global cuisines, spending time at the beach and, of course, cats.
+I moved to the U.S. at 15, starting in California with my host family. Since then, I've explored more than 15 states and collected a lot of stories along the way. Every new school, internship and city has brought meaningful people into my life who have shaped who I am today.
+
+Outside of finance, I'm a self-proclaimed expert in solo trips, group trips and inventing matcha recipes. I love cats, exploring new cuisines and finding little adventures with friends. If corporate life doesn't work out, you'll probably find me running a matcha shop. (Consider this my alternative business plan.)
+
+{% assign gallery = site.static_files | where: "path", "/Beyond_Finance_Gallery.jpg" | first %}
+{% if gallery %}
+<figure style="margin:1.25rem 0">
+<img src="{{ gallery.path | relative_url }}" alt="A collection of early memories, friendships, matcha, cats, New Orleans and Washington DC" style="width:100%;height:auto;border-radius:8px;" loading="lazy">
+<figcaption>Little moments, big memories — life beyond the numbers.</figcaption>
+</figure>
+{% endif %}
 
 ## Let's connect
 
