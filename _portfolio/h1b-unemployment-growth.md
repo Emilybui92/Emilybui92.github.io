@@ -13,7 +13,11 @@ How is H-1B visa issuance intensity associated with U.S. unemployment and real G
 
 ### Research Presentation
 
-<div class="actions" markdown="0"><a class="btn" href="/Stats%20Project%20Slide%20Deck%20%284%29.pdf" target="_blank" rel="noopener">View Full Research Presentation (PDF) ↗</a></div>
+<div style="max-width:620px;margin:20px 0;border:1px solid #d9e2eb;border-radius:9px;overflow:hidden;" markdown="0">
+<a href="/Stats%20Project%20Slide%20Deck%20%284%29.pdf" target="_blank" rel="noopener" style="display:block;text-decoration:none;">
+<img src="/H1B_Cover.png" alt="H-1B visas, unemployment and economic growth — presentation cover" style="display:block;width:100%;height:auto;" onerror="this.style.display='none'">
+<div style="padding:16px;"><strong>H-1B Visas, Unemployment and Economic Growth</strong><p style="margin:5px 0;">Full research presentation · PDF</p><span class="btn">Open Full Presentation (PDF) ↗</span></div>
+</a></div>
 
 ### Data and research design
 
