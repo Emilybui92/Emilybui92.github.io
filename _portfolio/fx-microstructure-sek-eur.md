@@ -15,11 +15,19 @@ Do Corporate customers face systematically wider execution-spread proxies than F
 
 This collaborative empirical project at Brandeis University explores customer heterogeneity in OTC foreign exchange markets, drawing on the customer-order-flow literature, including Osler, Mende and Menkhoff (2011).
 
-### Research Materials — Full Report & Presentation
+### Research Materials — Full Report &amp; Presentation
 
-<div class="actions" markdown="0">
-<a class="btn" href="/SEK_EUR_FX_Microstructure_Updated_Exact_Results.pdf" target="_blank" rel="noopener">Open Full Research Report (PDF) ↗</a>
-<a class="btn" href="/FX_Spread_Deck_11.21.26.pptx" download>Download Research Presentation (PPTX) ↓</a>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;margin:20px 0;" markdown="0">
+<a href="/SEK_EUR_FX_Microstructure_Updated_Exact_Results.pdf" target="_blank" rel="noopener" style="display:block;border:1px solid #d9e2eb;border-radius:9px;overflow:hidden;text-decoration:none;">
+<div style="height:245px;background:#f2f5f8;padding:12px;display:flex;align-items:center;justify-content:center;">
+{% assign cover = site.static_files | where: "path", "/FX_Report_Cover.png" | first %}
+{% if cover %}<img src="/FX_Report_Cover.png" alt="First page of FX research report" style="width:100%;height:100%;object-fit:contain;">{% else %}<span style="color:#28598b;font-weight:600;">Who Pays Wider FX Execution Spreads? · PDF</span>{% endif %}
+</div><div style="padding:15px;"><strong>Full Research Report</strong><p style="margin:5px 0;">15-step empirical analysis · PDF</p><span>Open report ↗</span></div></a>
+<a href="/FX_Spread_Deck_11.21.26.pptx" download style="display:block;border:1px solid #d9e2eb;border-radius:9px;overflow:hidden;text-decoration:none;">
+<div style="height:245px;background:#f2f5f8;padding:12px;display:flex;align-items:center;justify-content:center;">
+{% assign cover = site.static_files | where: "path", "/FX_Slide_Cover.png" | first %}
+{% if cover %}<img src="/FX_Slide_Cover.png" alt="First slide of FX research presentation" style="width:100%;height:100%;object-fit:contain;">{% else %}<span style="color:#28598b;font-weight:600;">Who Pays Wider FX Execution Spreads? · PPTX</span>{% endif %}
+</div><div style="padding:15px;"><strong>Research Presentation</strong><p style="margin:5px 0;">Methods, findings and figures · PPTX</p><span>Download presentation ↓</span></div></a>
 </div>
 
 Preliminary research · November 2026.
