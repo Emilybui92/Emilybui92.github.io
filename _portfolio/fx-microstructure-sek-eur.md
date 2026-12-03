@@ -1,69 +1,54 @@
 ---
+layout: single
 title: "Who Pays Wider FX Execution Spreads?"
-excerpt: "Observational study of SEK/EUR customer transaction prices versus an Olsen reference midpoint. Corporate and Individual customers show markedly wider execution-spread proxies than Financial and Treasury customers."
+excerpt: "Work in progress · Empirical evidence from 109,049 SEK/EUR customer transactions."
 collection: portfolio
 permalink: /projects/fx-microstructure-sek-eur/
 date: 2026-11-22
 ---
 
-**Brandeis University | FX Microstructure Research**  
-First draft · November 2026  
-Collaborative empirical project (with research deck and Python analysis)
+**WORK IN PROGRESS · UNPUBLISHED RESEARCH · NOVEMBER 2026**
 
-## Overview
+### Research question
 
-This observational study examines whether different types of customers face systematically different execution costs in the SEK/EUR foreign-exchange market. Using more than 100,000 eligible customer transactions from reporting banks (2001–2004), we measure how far each trade price sits from a contemporaneous reference midpoint.
+Do Corporate customers face systematically wider execution-spread proxies than Financial customers in the SEK/EUR foreign exchange market? How much of the difference persists after accounting for transaction size, dealer-day conditions, trade direction and market liquidity?
 
-**Primary finding:** Corporate customers exhibit substantially wider execution-spread proxies than Financial customers. The gap remains large and statistically significant even after controlling for bank-day conditions, trade size, trade direction, and quoted market spreads. The gap also narrows as trade size increases.
+This collaborative empirical project at Brandeis University explores customer heterogeneity in OTC foreign exchange markets, drawing on the customer-order-flow literature, including Osler, Mende and Menkhoff (2011).
 
-## Key Results (from the research pipeline)
+### Key findings
 
-| Metric | Value |
-|--------|-------|
-| Eligible external customer trades | 109,049 |
-| Median spread proxy – Corporate | 30.86 bps |
-| Median spread proxy – Financial | 4.34 bps |
-| Unadjusted median gap | +26.52 bps |
-| Controlled fixed-effects Corporate coefficient | ≈ +26 bps |
-| Corporate × log(size) interaction | ≈ −9.8 (gap narrows with size) |
-| Within-group median gap (comparable bank-day-size cells) | +34.66 bps |
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin:24px 0" markdown="0">
+<div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">109,049</strong><br>Eligible trades</div>
+<div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">26.52 bps</strong><br>Raw median gap</div>
+<div style="border:1px solid #ddd;padding:16px;border-radius:8px"><strong style="font-size:26px;color:#793e51">274</strong><br>Comparable groups</div>
+</div>
 
-Corporate and Individual customers form a high-proxy cluster; Financial and Treasury customers form a low-proxy cluster.
+<figure style="margin:24px 0;max-width:580px" markdown="0">
+<svg viewBox="0 0 340 152" width="100%" role="img" aria-label="Corporate median proxy 30.86 basis points; Financial 4.34 basis points">
+<text x="4" y="18" fill="currentColor" font-size="13">Corporate · 30.86 bps</text><rect x="4" y="27" width="283" height="27" rx="4" fill="#793e51"/>
+<text x="4" y="82" fill="currentColor" font-size="13">Financial · 4.34 bps</text><rect x="4" y="91" width="40" height="27" rx="4" fill="#8795a5"/>
+<text x="4" y="146" fill="currentColor" font-size="11">Median full-spread-equivalent proxy (basis points)</text>
+</svg><figcaption>Descriptive medians from the eligible sample; not adjusted regression estimates.</figcaption></figure>
 
-## Outcome Definition
+- Corporate and Individual customers exhibit wider proxies than Financial and Treasury customers.
+- The median within-group Corporate–Financial difference is 34.66 bps across 274 comparable bank-day-size groups.
+- Controlled OLS specifications retain a positive Corporate–Financial association; trade-size interactions suggest the gap generally narrows with size.
+- Alternative midpoint specifications produce similar coefficients.
 
-Execution-spread proxy (basis points):
+### Data and methodology
 
-$$\text{SpreadProxy}_i = 2 \times 10{,}000 \times \frac{|\text{Price}_i - \text{Mid}_i|}{\text{Mid}_i}$$
+The observational sample comprises external customer transactions in SEK/EUR from 2001–2004. The outcome is a full-spread-equivalent proxy, calculated as twice the absolute transaction-price deviation from an Olsen reference midpoint, expressed in basis points:
 
-The factor of 2 converts a one-sided absolute deviation into a full-spread equivalent. The midpoint is an Olsen minute average (benchmark proxy, not an executable quote). Timestamp alignment has not been independently verified.
+**Spread proxy = 20,000 × |trade price − reference midpoint| / reference midpoint.**
 
-## Empirical Strategy (15-step workflow)
+The 15-step Python research workflow includes descriptive distributions, Welch comparisons, ANOVA, OLS, bank-day fixed effects, controls for size, direction and Reuters quoted spread, customer-type-by-size interactions, common-support comparisons, outlier sensitivity and alternative benchmark checks.
 
-1. Sample construction and descriptive statistics  
-2. Welch two-sample test (Corporate vs Financial)  
-3. Four-group ANOVA / distributional comparison  
-4. Raw OLS with Financial as reference  
-5. Bank × trading-day fixed effects  
-6. Controlled fixed-effects regression (size, side, Reuters spread)  
-7. Customer type × log trade-size interaction  
-8. Common-support analysis (bank-day-size overlap)  
-9. Within-group median differences  
-10. Robustness to outliers, missingness, and trimming  
-11–14. Benchmark validity and alternative midpoint checks  
-15. Synthesis and limitations
+### Interpretation and limitations
 
-## Interpretation and Caveats
+The results identify associations rather than causal effects. The proxy is not a directly observed executable quoted spread, a measure of dealer profit, or evidence of discriminatory pricing. Intra-minute benchmark inconsistencies and unverified timestamp alignment limit interpretation. Dealer inventory and customer information are not directly identified.
 
-- The proxy is **not** a directly observed quoted spread.  
-- Results show persistent associations, **not** proof of discriminatory pricing, causality, or dealer profit.  
-- Intra-minute benchmark inconsistencies and unverified timestamp alignment are important measurement limitations.  
-- Customer category is an explanatory correlate rather than a causal treatment.
+### Next steps
 
-## Materials
+Validate benchmark timing, examine additional transaction characteristics and refine the economic interpretation of customer heterogeneity.
 
-- Integrated empirical research report (32-page synthesis)  
-- Research presentation deck  
-- Supporting Python analysis figures and model outputs  
-
-*This page summarizes the first-draft research. Full code, data, and refined results will be linked as they become public.*
+**Research status:** Preliminary report; not peer reviewed or published. This page is a portfolio summary of ongoing research, not a journal article. The full report, transaction data and code are not hosted here.
